@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Para el amor de mi vida ❤️</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+   background:linear-gradient(
+135deg,
+#ff9a9e,
+#fad0c4,
+#fbc2eb,
+#a18cd1
+);
+    min-height:100vh;
+    font-family:'Segoe UI',sans-serif;
+    color:black;
+    overflow-x:hidden;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+    padding:30px;
+    position:relative;
+    z-index:10;
+}
+
+h1{
+    text-align:center;
+    margin-top:40px;
+    font-size:2.2rem;
+    font-family:'Dancing Script', cursive;
+}
+
+.subtitulo{
+    text-align:center;
+    margin-top:10px;
+    color:#000000;
+    font-family:'Dancing Script', cursive;
+    font-size:1.4rem;
+}
+
+.card{
+    background:rgba(255,255,255,0.40);
+    padding:25px;
+    border-radius:20px;
+    margin-top:25px;
+    border:2px solid rgba(255,255,255,0.7);
+    box-shadow:0 8px 25px rgba(0,0,0,0.15);
+    font-family:'Times New Roman', serif;
+    font-size:1.1rem;
+    line-height:1.8;
+}
+
+.card h2{
+    margin-bottom:15px;
+    font-family:'Dancing Script', cursive;
+    font-size:1.5rem;
+}
+.galeria{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+    margin-top:20px;
+}
+
+.foto{
+    width:220px;
+    height:220px;
+    object-fit:cover;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    transition:0.3s;
+}
+
+.foto:hover{
+    transform:scale(1.08);
+    cursor:pointer;
+}
+#contador{
+    font-size:1.5rem;
+    color:black;
+    text-align:center;
+    line-height:2;
+    font-weight:bold;
+    font-family:'Georgia', serif;
+    font-size:1.5rem;
+    font-weight:bold;
+}
+button{
+    background:#ff4f81;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+#mensaje{
+    margin-top:15px;
+    font-size:1.2rem;
+}
+
+.corazon{
+    position:fixed;
+    bottom:-50px;
+    pointer-events:none;
+    z-index:1;
+    animation:flotar linear forwards;
+}
+
+@keyframes flotar{
+
+    0%{
+        transform:translateY(0);
+        opacity:1;
+    }
+
+    100%{
+        transform:translateY(-120vh);
+        opacity:0;
+    }
+
+}
+
+.firma{
+    text-align:center;
+    margin:50px 0;
+    color:#020202;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<audio id="musica" loop>
+    <source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+
+<h1>❤️ Para el amor de mi vida ❤️</h1>
+
+<p class="subtitulo">
+Desde el 12 de octubre de 2024
+</p>
+
+<div class="card">
+  <h2>💖 Bienvenida</h2>
+  <p>
+    Esta página es un pedacito de todo lo que siento por ti ❤️
+  </p>
+</div>
+
+<div class="card">
+
+<h2>💌 Carta para ti</h2>
+
+<p>
+Mi amor,
+
+Hoy quería dedicarte unas palabras porque hay muchas cosas que a veces siento y no siempre sé cómo expresar.
+
+Gracias por estar a mi lado, por acompañarme en los días buenos y en los difíciles, por escucharme cuando necesito hablar y por darme tu apoyo incluso cuando las cosas no salen como espero.
+
+Gracias por tu paciencia, por tu cariño y por cada pequeño detalle que tienes conmigo. Gracias por hacerme sentir importante, querida y segura. Hay momentos en los que quizás no te das cuenta de cuánto significan para mí tus palabras, tu compañía o simplemente saber que estás ahí.
+
+Admiro la forma en que me cuidas, la manera en que te preocupas por mí y todo el amor que me das cada día. Contigo he encontrado a una persona especial, alguien con quien puedo ser completamente yo misma y con quien me siento feliz de compartir mi vida.
+
+Quiero que sepas que valoro profundamente todo lo que haces por mí, todo lo que hemos vivido juntos y todos los recuerdos que hemos construido. Eres una de las personas más importantes en mi vida y agradezco cada día la suerte de tenerte.
+
+Gracias por ser tú, por tu amor, por tu compañía y por hacer mi vida más bonita con tu presencia.
+
+Te amo muchísimo, mi vida. ❤️
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>⏳ Tiempo juntos</h2>
+<h3 style="text-align:center;color:#000000;">
+Cada segundo contigo ha valido la pena ❤️
+</h3>
+
+<p id="contador"></p>
+
+</div>
+
+<div class="card">
+
+<h2>🌹 Lo que más agradezco de ti</h2>
+
+<p>
+Hay muchas cosas que agradezco de ti, más de las que podría escribir en una sola página.
+
+Agradezco tu compañía, porque haces que incluso los días más simples sean especiales.
+
+Agradezco tu paciencia, porque siempre me escuchas y me entiendes incluso cuando no sé cómo explicar lo que siento.
+
+Agradezco tu apoyo, porque siempre encuentro en ti una persona que me anima a seguir adelante y que cree en mí incluso cuando yo misma dudo.
+
+Agradezco cada momento que compartimos, cada conversación, cada risa y cada recuerdo que hemos construido juntos.
+
+Agradezco la tranquilidad que me das, la confianza que me inspiras y la forma tan bonita en que me haces sentir querida.
+
+Pero, sobre todo, agradezco que seas tú. Porque tu forma de ser, tu cariño, tu manera de cuidarme y de estar presente en mi vida son cosas que valoro profundamente.
+
+Gracias por acompañarme, por estar para mí cuando te necesito y por hacer mi vida más feliz con tu presencia.
+
+❤️
+</p>
+
+<p style="text-align:center; margin-top:20px;">
+Y si tuviera que resumir todo en una sola frase,
+sería simplemente: gracias por llegar a mi vida. ❤️
+</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>💖 ¿Por qué te amo?</h2>
+
+<button onclick="mostrarMensaje()">
+Descubrir
+</button>
+
+<p id="mensaje"></p>
+
+</div>
+<div class="card">
+
+<h2>🎵 Una canción para ti</h2>
+
+<p>
+No es solo música…  
+es una pequeña forma de decirte lo que siento cuando pienso en ti ❤️
+</p>
+
+<div style="text-align:center; margin-top:15px;">
+    <button onclick="document.getElementById('musica').play()">
+        ▶️ Reproducir canción
+    </button>
+
+    <button onclick="document.getElementById('musica').pause()" style="margin-left:10px;">
+        ⏸️ Pausar
+    </button>
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>🚀 Nuestro futuro</h2>
+
+<p>
+No sé exactamente qué nos depara el futuro, ni todos los caminos que la vida tiene preparados para nosotros, pero hay algo que sí sé con certeza: me hace muy feliz imaginarlo contigo.
+
+Me emociona pensar en todos los momentos que aún nos faltan por vivir, en las nuevas experiencias que podremos compartir, en los sueños que construiremos juntos y en todos los recuerdos que seguiremos creando con el paso del tiempo. Me gusta pensar que, sin importar los retos que aparezcan, podremos enfrentarlos de la mano, apoyándonos y acompañándonos como siempre lo hemos hecho.
+
+Quiero seguir celebrando tus logros, estar contigo en los días buenos y en los difíciles, escucharte cuando lo necesites y seguir siendo una persona en la que puedas confiar. Quiero seguir compartiendo risas, conversaciones interminables, pequeños momentos que parecen simples pero que terminan convirtiéndose en los recuerdos más valiosos.
+
+Gracias por formar parte de mi vida, por todo el amor que me das, por tu compañía, por tu paciencia y por cada detalle que tienes conmigo. Espero que el futuro nos regale muchas oportunidades para seguir creciendo juntos, seguir aprendiendo el uno del otro y seguir construyendo una historia llena de amor, confianza y felicidad.
+
+Y aunque no pueda saber todo lo que vendrá mañana, hay algo que deseo con todo mi corazón: seguir compartiendo mi vida contigo y seguir eligiéndote una y otra vez.
+
+❤️
+
+</p>
+
+
+</div>
+<div class="card">
+
+<h2>✨ Por si algún día olvidas lo importante que eres para mí</h2>
+
+<p>
+Si algún día dudas de lo mucho que significas para mí, quiero que vuelvas a leer estas palabras.
+
+Quiero que recuerdes que eres la persona más especial que tengo en mi vida y que agradezco profundamente cada momento que compartimos juntos.
+
+Quiero que recuerdes todas las veces que me has hecho sonreír cuando más lo necesitaba, todas las veces que me has escuchado con paciencia, que me has apoyado, acompañado y hecho sentir querida.
+
+Quiero que recuerdes que valoro cada conversación, cada detalle, cada abrazo y cada instante que hemos vivido juntos, porque todos ellos ocupan un lugar muy especial en mi corazón.
+
+A veces las personas no siempre se dan cuenta del impacto tan bonito que tienen en la vida de alguien más, por eso quiero que sepas que tu presencia ha hecho mi vida más feliz, más tranquila y mucho más especial.
+
+Y si alguna vez te preguntas qué siento por ti, la respuesta siempre será la misma: te amo infinitamente, te admiro por la persona que eres y me siento muy afortunada de tenerte en mi vida.
+
+Así que, si algún día necesitas un recordatorio, vuelve a esta página y recuerda que hay alguien que te valora, te aprecia y te ama con todo su corazón.
+
+❤️
+</p>
+
+</div>
+<div class="card">
+
+<h2>📸 Cada foto guarda un momento especial</h2>
+
+<div class="galeria">
+
+<img src="foto1.jpeg" class="foto">
+<img src="foto2.jpeg" class="foto">
+<img src="foto3.jpeg" class="foto">
+<img src="foto4.jpeg" class="foto">
+<img src="foto5.jpeg" class="foto">
+<img src="foto6.jpeg" class="foto">
+<img src="foto7.jpeg" class="foto">
+<img src="foto8.jpeg" class="foto">
+<img src="foto9.jpeg" class="foto">
+<img src="foto10.jpeg" class="foto">
+<img src="foto11.jpeg" class="foto">
+<img src="foto12.jpeg" class="foto">
+<img src="foto13.jpeg" class="foto">
+<img src="foto14.jpeg" class="foto">
+<img src="foto15.jpeg" class="foto">
+
+</div>
+</div>
+<div class="card" style="text-align:center; margin-top:40px;">
+
+<h2>💖 Un detalle para ti</h2>
+
+<p>
+Hice esta página con mucho amor, pensando en nosotros y en todo lo que hemos vivido juntos ❤️  
+No es algo perfecto ni complicado, pero es algo hecho con el corazón, solo para ti.
+</p>
+
+<p style="margin-top:15px;">
+Quise reunir aquí algunos de nuestros momentos, mis palabras y todo lo que siento, porque a veces no siempre encuentro la forma de decirlo en persona.
+</p>
+
+<p style="margin-top:15px;">
+Espero que cuando la veas te saque una sonrisa y te recuerde lo importante que eres para mí 💕
+</p>
+
+<p style="margin-top:15px; font-weight:bold;">
+Te amo infinitamente ❤️
+</p>
+
+</div>
+
+<p class="firma">
+Con todo mi amor ❤️
+</p>
+
+</div>
+
+<script>
+
+const fechaInicio = new Date("2024-10-12T00:00:00");
+
+function actualizarContador() {
+
+    const ahora = new Date();
+
+    let años = ahora.getFullYear() - fechaInicio.getFullYear();
+    let meses = ahora.getMonth() - fechaInicio.getMonth();
+    let dias = ahora.getDate() - fechaInicio.getDate();
+
+    if (dias < 0) {
+        meses--;
+
+        const ultimoMes = new Date(
+            ahora.getFullYear(),
+            ahora.getMonth(),
+            0
+        );
+
+        dias += ultimoMes.getDate();
+    }
+
+    if (meses < 0) {
+        años--;
+        meses += 12;
+    }
+
+    const diferencia = ahora - fechaInicio;
+
+    const horas = Math.floor(
+        (diferencia % (1000 * 60 * 60 * 24)) /
+        (1000 * 60 * 60)
+    );
+
+    const minutos = Math.floor(
+        (diferencia % (1000 * 60 * 60)) /
+        (1000 * 60)
+    );
+
+    const segundos = Math.floor(
+        (diferencia % (1000 * 60)) /
+        1000
+    );
+
+    document.getElementById("contador").innerHTML = `
+        ❤️ ${años} año${años != 1 ? "s" : ""}<br>
+        💕 ${meses} mes${meses != 1 ? "es" : ""}<br>
+        💖 ${dias} día${dias != 1 ? "s" : ""}<br>
+        💘 ${horas} hora${horas != 1 ? "s" : ""}<br>
+        💓 ${minutos} minuto${minutos != 1 ? "s" : ""}<br>
+        💞 ${segundos} segundo${segundos != 1 ? "s" : ""}<br><br>
+
+        Amándote desde el 12 de octubre de 2024 ✨
+    `;
+}
+
+actualizarContador();
+
+setInterval(actualizarContador, 1000);
+
+const mensajes = [
+
+"Porque haces que mis días sean más felices ❤️",
+
+"Porque siempre me apoyas ❤️",
+
+"Porque contigo puedo ser yo misma ❤️",
+
+"Porque me haces reír incluso en los días difíciles ❤️",
+
+"Porque eres mi lugar favorito ❤️",
+
+"Porque haces que mi mundo sea mejor ❤️",
+
+"Porque siempre encuentras la manera de hacerme sonreír ❤️",
+
+"Porque me haces sentir amada y valorada ❤️",
+
+"Porque puedo contar contigo en cualquier momento ❤️",
+
+"Porque tus abrazos me hacen sentir en casa ❤️",
+
+"Porque me escuchas cuando más lo necesito ❤️",
+
+"Porque celebras mis logros como si fueran tuyos ❤️",
+
+"Porque me acompañas incluso en mis días más complicados ❤️",
+
+"Porque haces que las cosas simples se vuelvan especiales ❤️",
+
+"Porque me das tranquilidad con solo estar a mi lado ❤️",
+
+"Porque me haces sentir segura y querida ❤️",
+
+"Porque eres una persona increíble ❤️",
+
+"Porque me inspiras a ser una mejor versión de mí ❤️",
+
+"Porque me demuestras tu amor con pequeños detalles ❤️",
+
+"Porque cada día contigo es un día feliz ❤️",
+
+"Porque contigo aprendí que el amor también es compañerismo ❤️",
+
+"Porque eres mi persona favorita ❤️",
+
+"Porque agradezco tenerte en mi vida ❤️"
+
+];
+
+function mostrarMensaje(){
+
+    const aleatorio =
+    mensajes[Math.floor(Math.random()*mensajes.length)];
+
+    document.getElementById("mensaje").innerHTML =
+    aleatorio;
+
+}
+
+function crearCorazon(){
+
+    const corazon = document.createElement("div");
+
+    corazon.innerHTML = "❤️";
+
+    corazon.className = "corazon";
+
+    corazon.style.left =
+    Math.random() * window.innerWidth + "px";
+
+    corazon.style.fontSize =
+    (Math.random() * 25 + 15) + "px";
+
+    corazon.style.animationDuration =
+    (Math.random() * 5 + 5) + "s";
+
+    document.body.appendChild(corazon);
+
+    setTimeout(() => {
+        corazon.remove();
+    }, 10000);
+
+}
+
+setInterval(crearCorazon,200);
+
+</script>
+<div style="
+position:fixed;
+left:100px;
+top:200px;
+font-size:50px;
+z-index:9999;">
+</div>
+</body>
+</html>
